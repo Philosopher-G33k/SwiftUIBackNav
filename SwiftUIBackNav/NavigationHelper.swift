@@ -9,7 +9,11 @@ import SwiftUI
 import UIKit
 
 class NavigationHelper: ObservableObject {
+    static let shared = NavigationHelper()
+    
     weak var navigationController: UINavigationController?
+    
+    private init() {}
     
     func popToScreen(_ targetScreen: Int) {
         guard let navController = navigationController else { return }
@@ -28,17 +32,5 @@ class NavigationHelper: ObservableObject {
     
     func popToRoot() {
         navigationController?.popToRootViewController(animated: true)
-    }
-}
-
-// Environment key for NavigationHelper
-struct NavigationHelperKey: EnvironmentKey {
-    static let defaultValue = NavigationHelper()
-}
-
-extension EnvironmentValues {
-    var navigationHelper: NavigationHelper {
-        get { self[NavigationHelperKey.self] }
-        set { self[NavigationHelperKey.self] = newValue }
     }
 }

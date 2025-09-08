@@ -18,6 +18,36 @@
             endingLineNumber = "87"
             landmarkName = "Screen5View_Previews"
             landmarkType = "14">
+            <Locations>
+               <Location
+                  uuid = "07702A88-F0D6-489A-A412-FFCC9B2E6CDA - 1f0b92c540b09607"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "static SwiftUIBackNav.Screen5View_Previews.previews.getter : some"
+                  moduleName = "SwiftUIBackNav.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/ishanmalviya/Development/iOS/SwiftUIBackNav/SwiftUIBackNav/Screen5View.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "89"
+                  endingLineNumber = "89">
+               </Location>
+               <Location
+                  uuid = "07702A88-F0D6-489A-A412-FFCC9B2E6CDA - 1f0b92c540b096e6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "static SwiftUIBackNav.Screen5View_Previews.previews.getter : some"
+                  moduleName = "SwiftUIBackNav.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/ishanmalviya/Development/iOS/SwiftUIBackNav/SwiftUIBackNav/Screen5View.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "88"
+                  endingLineNumber = "88">
+               </Location>
+            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
    </Breakpoints>

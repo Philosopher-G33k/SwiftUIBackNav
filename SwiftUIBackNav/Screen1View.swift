@@ -8,7 +8,6 @@
 import SwiftUI
 
 struct Screen1View: View {
-    @EnvironmentObject var navigationHelper: NavigationHelper
     
     var body: some View {
         VStack(spacing: 40) {
@@ -19,7 +18,7 @@ struct Screen1View: View {
                 .fontWeight(.bold)
                 .foregroundColor(.primary)
             
-            NavigationLink(destination: Screen2View().environmentObject(navigationHelper)) {
+            NavigationLink(destination: Screen2View()) {
                 Text("Go to Next Screen")
                     .font(.headline)
                     .foregroundColor(.white)

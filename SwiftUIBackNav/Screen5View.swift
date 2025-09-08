@@ -8,7 +8,6 @@
 import SwiftUI
 
 struct Screen5View: View {
-    @EnvironmentObject var navigationHelper: NavigationHelper
     
     var body: some View {
         VStack(spacing: 20) {
@@ -29,7 +28,7 @@ struct Screen5View: View {
                     .padding(.top, 20)
                 
                 Button(action: {
-                    navigationHelper.popToScreen(1)
+                    NavigationHelper.shared.popToScreen(1)
                 }) {
                     Text("Pop to Screen 1")
                         .font(.subheadline)
@@ -41,7 +40,7 @@ struct Screen5View: View {
                 }
                 
                 Button(action: {
-                    navigationHelper.popToScreen(2)
+                    NavigationHelper.shared.popToScreen(2)
                 }) {
                     Text("Pop to Screen 2")
                         .font(.subheadline)
@@ -53,7 +52,7 @@ struct Screen5View: View {
                 }
                 
                 Button(action: {
-                    navigationHelper.popToScreen(3)
+                    NavigationHelper.shared.popToScreen(3)
                 }) {
                     Text("Pop to Screen 3")
                         .font(.subheadline)
@@ -65,7 +64,7 @@ struct Screen5View: View {
                 }
                 
                 Button(action: {
-                    navigationHelper.popToScreen(4)
+                    NavigationHelper.shared.popToScreen(4)
                 }) {
                     Text("Pop to Screen 4")
                         .font(.subheadline)

@@ -38,11 +38,9 @@ class ViewController: UIViewController {
     }
     
     @objc private func openSwiftUIView() {
-        let navigationHelper = NavigationHelper()
-        navigationHelper.navigationController = self.navigationController
+        NavigationHelper.shared.navigationController = self.navigationController
         
         let swiftUIView = Screen1View()
-            .environmentObject(navigationHelper)
         let hostingController = UIHostingController(rootView: swiftUIView)
         navigationController?.pushViewController(hostingController, animated: true)
     }
